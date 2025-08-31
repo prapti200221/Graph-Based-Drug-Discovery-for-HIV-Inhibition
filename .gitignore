@@ -1,0 +1,15 @@
+*.DS_Store
+*.virtual_documents/
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+**/.ipynb_checkpoints/*
+
+# Ignore the dataset directory
+shameek/dataset/
+
+# Ignore the kernels data
+precomputed_kernels
+# Ignore the dataset directory 
+code/dataset/
